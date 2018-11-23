@@ -69,3 +69,6 @@ COMMAND SECTION         top
        backslash followed by certain characters specifies input characters
 
 ![lesskey1](https://github.com/nidhishah25/Unix-and-Shell-Programming-16CS33-Assignment-/blob/master/lesskey1.PNG)
+
+
+![lesskey2](https://github.com/nidhishah25/Unix-and-Shell-Programming-16CS33-Assignment-/blob/master/lesskey2.PNG)
