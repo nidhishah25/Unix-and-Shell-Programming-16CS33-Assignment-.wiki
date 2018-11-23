@@ -1,11 +1,18 @@
 LESSKEY(1)                 General Commands Manual                LESSKEY(1)
+
+
 NAME         top
-       lesskey - specify key bindings for less
+       
+      lesskey - specify key bindings for less
+
+
 SYNOPSIS         top
        lesskey [-o output] [--] [input]
        lesskey [--output=output] [--] [input]
        lesskey -V
        lesskey --version
+
+
 DESCRIPTION         top
        Lesskey is used to specify a set of key bindings to be used by less.
        The input file is a text file which describes the key bindings.  If
@@ -60,3 +67,5 @@ COMMAND SECTION         top
        indicate a control key.  A backslash followed by one to three octal
        digits may be used to specify a character by its octal value.  A
        backslash followed by certain characters specifies input characters
+
+![lesskey1](https://github.com/nidhishah25/Unix-and-Shell-Programming-16CS33-Assignment-/blob/master/lesskey1.PNG)
